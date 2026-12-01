@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation
-  version: "0.66b2"
+  version: "0.66b3"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation-${{ version }}.tar.gz
-  sha256: 02b094150e53b76f5906d75e628dbb3833bbc6e62fa109b5c7ba0c081865e923
+  sha256: 1b180c16b783b9ad0ffbe95f5a31867df3a2957d4b79b7128e152b6fd31fff87
 
 build:
   number: 0
