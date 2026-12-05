@@ -29,7 +29,6 @@ requirements:
   run:
     - python >=${{ python_min }}
     - opentelemetry-api ~=1.4
-    - setuptools >=16.0
     - wrapt >=1.0.0,<3.0.0
     - packaging >=18.0
     - opentelemetry-semantic-conventions ==${{ version }}
